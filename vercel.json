@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "src/app/api/ask/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/consolidate/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/reports/generate/route.ts": {
+      "maxDuration": 60
+    },
+    "src/app/api/segments/[id]/profile/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}
